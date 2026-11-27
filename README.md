@@ -1,4 +1,4 @@
-# MythicPets
+
 
 Roblox-проект на Luau с синхронизацией кода через Rojo.
 
